@@ -92,7 +92,6 @@ Add to `claude_desktop_config.json`:
 
 ### Proxmox LXC Container
 
-See [PROXMOX_SETUP.md](PROXMOX_SETUP.md) for a complete step-by-step guide.
 
 ### Docker
 
