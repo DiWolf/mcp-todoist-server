@@ -156,7 +156,7 @@ async def handle_sse(request: Request):
     if not check_auth(request):
         from starlette.responses import JSONResponse
         return JSONResponse({"error": "Unauthorized"}, status_code=401)
-    async with sse.connect_session(
+    async with sse.connect_sse(
         request.scope, request.receive, request._send
     ) as [read_stream, write_stream]:
         await mcp._mcp_server.run(
